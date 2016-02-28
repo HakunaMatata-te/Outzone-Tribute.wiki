@@ -6,6 +6,6 @@
 
 * [User Interface](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface)
 
-* [Art and Design](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art)
+* [Art](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art)
 
 * [Audio](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Audio)

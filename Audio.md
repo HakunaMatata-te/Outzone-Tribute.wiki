@@ -1,5 +1,16 @@
 # Audio
 
+* Source:
+
+ * **Out Zone, Snow Bros. / Toaplan**
+
+ * **Pony Canyon / Scitron PCCB-00044 Oct 21, 1990**
+
+* Sound Composer:
+
+ * **Tatsuya Uemura**
+
+
 ## Music
 
 ### UI

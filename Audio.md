@@ -2,8 +2,14 @@
 
 ## Music
 
+### UI
 * [Coin (Credit)](https://drive.google.com/open?id=0B4VE67xz6BFCeXNHR2xRRzJuNG8)
+* [For Tomorrow (Continue)](https://drive.google.com/open?id=0B4VE67xz6BFCOWFWNEVqakpKYUE)
+* [Eternal Life (Name Entry)](https://drive.google.com/open?id=0B4VE67xz6BFCMVJQdkZFdHVmSG8)
+
+### In Game
 * [Operation (Start) - To the Earth (Ver. 1.0) (Chapter 1)](https://drive.google.com/open?id=0B4VE67xz6BFCeW9mWHpmSmM3dGc)
+* [To the Earth (Ver. 1.1) (Chapter 1, When skiped demo scene)](https://drive.google.com/open?id=0B4VE67xz6BFCbUc3d1hSUlJ1Yms)
 * [To the Earth (Ver1.0) (Chapter 1)](https://drive.google.com/open?id=0B4VE67xz6BFCbmRoSC1EMDNJdjQ)
 * [Pump Them with Bullets (Chapter 2)](https://drive.google.com/open?id=0B4VE67xz6BFCYm92VlJnWlp2ekU)
 * [Hired Gun in O,Z (Chapter 3)](https://drive.google.com/open?id=0B4VE67xz6BFCdUxpeHB1bVZiODg)
@@ -13,9 +19,7 @@
 * [Get the Last Laugh (Chapter 7)](https://drive.google.com/open?id=0B4VE67xz6BFCMVVlMDRNMDNZODA)
 * [Flower of Victory (Ending)]()
 * [Game Over](https://drive.google.com/open?id=0B4VE67xz6BFCcVlWTlJiZmhGM0k)
-* [For Tomorrow (Continue)](https://drive.google.com/open?id=0B4VE67xz6BFCOWFWNEVqakpKYUE)
-* [Eternal Life (Name Entry)](https://drive.google.com/open?id=0B4VE67xz6BFCMVJQdkZFdHVmSG8)
-* [To the Earth (Ver. 1.1) (Chapter 1, When skiped demo scene)](https://drive.google.com/open?id=0B4VE67xz6BFCbUc3d1hSUlJ1Yms)
+
 
 ## FX
 

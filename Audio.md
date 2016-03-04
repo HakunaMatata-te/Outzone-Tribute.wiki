@@ -1,4 +1,1 @@
-<audio controls preload> 
-    <source src="audio.mp3"></source> 
-    <source src="audio.ogg"></source> 
-</audio>
+<script src="https://api.html5media.info/1.1.8/html5media.min.js"></script>

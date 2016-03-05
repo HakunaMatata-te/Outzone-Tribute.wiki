@@ -1,4 +1,4 @@
-### Sprites
+# Sprites
 ## Character Sprites
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Character%20sprites.png)
 ---
@@ -6,6 +6,11 @@
 ## Weapon Shots Sprites
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Weapon%20shots.png)
 ---
+
+## Bosses Sprites
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/bos1.png)
+---
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Boss3.png)
 
 ## Explosion Sprites (Objects)
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Lvl%201%20-%20explosions.png)
@@ -23,6 +28,14 @@
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Big%20object%20explosion.png)
 ---
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/More%20explosions_.png)
+---
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Boss4.png)
+---
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Boss5.png)
+---
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Boss6.png)
+---
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Boss7.png)
 ---
 
 ## Player Death Explosion Sprites

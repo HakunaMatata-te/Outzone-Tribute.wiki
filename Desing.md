@@ -39,3 +39,17 @@ Limited range flame-thrower that does massive damage to a limited area wherever 
 **Bombs:**  
 Already available at the start of the game, they act as an alternative weapon and are fired with a different button.  When a bomb is used all the projectiles and minor enemies will be destroyed, major enemies will suffer high damage. Bombs are the only weapon in the game that as ammunition mechanics, the player starts whit 3 bombs to fire and 1 is consumed each time the player uses the bomb, more ammo can be picked through the level.  The ammo for bombs is capped at 10 bombs, picking more bombs ammo will result in a direct gain of 5000 points, the remaining bombs at the end of the level will also add 5000 points to the score without being consumed.
 
+
+#Power ups
+
+|**Icon**|**Description**|
+|---|---|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Energy%20refill.jpg)|Fills a portion of the energy bar. You must pick these during the game since when the energy bar reaches 0 you’ll die.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Change%20weapon.jpg)|Changes between the two main weapons.If the player has a Special weapon picking up this power up will un equip it giving the previous main weapon instead of switching to the other one.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Weapon%20upgrade.jpg)|Upgrades the main weapons by 1 level, capped at 3. Upgrades are maintained if the weapon is switched.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Bomb.jpg)|Adds another bomb shoot to the ones you have. Capped at 10.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Super%20ball.jpg)|Change the weapon to the Super Ball.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Super%20burner.jpg)|Change the weapon to the Super Burner.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Speed%20up.jpg)|Increases the player speed.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Shield.jpg)|Shields up the player making him immune to the next hit he receives.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Energy%20extend.jpg)|Extends the energy bar and fills it completely.|

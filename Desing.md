@@ -15,3 +15,27 @@ The player will die if any enemy or projectile hits him, and if there's the case
 
 The game is divided in 7 stages each one of them has a boss that has to be beaten to advance further, just before entering each boss-fight it can be seen a message wrote on the ground indicating which boss it is. 
 Defeating all 7 bosses will restart the game with increased difficulty, this will only happen one time, if all the bosses are defeated a second time the game will maintain the difficulty, making and endless loop.
+
+
+#Weapons
+
+###Main weapons
+
+**All-direction laser:**  
+The weapon equipped at the start of the game, when the fire button is pressed or held down this weapon continuously shot bullets at the direction the player is facing. 
+
+**Forward gun:**  
+Fires tree bullets that spread as they travel forward each time the player press the fire button, it isn’t an automatic weapon meaning that if the player hols down the fire button nothing will happen. This weapon locks the player facing position looking forward, making impossible for the player to fire a backwards shot.
+
+
+###Special Weapons
+
+**Super ball:**  
+Energy ball that circles around the player when the fire button is held down, when the fire button is released the ball is fired to the top of the screen. Trespass walls.
+
+**Super burner:**  
+Limited range flame-thrower that does massive damage to a limited area wherever the player is facing the player is facing, will continuously fire if the fire button is held down. The flame can be blocked by walls or enemies.
+
+**Bombs:**  
+Already available at the start of the game, they act as an alternative weapon and are fired with a different button.  When a bomb is used all the projectiles and minor enemies will be destroyed, major enemies will suffer high damage. Bombs are the only weapon in the game that as ammunition mechanics, the player starts whit 3 bombs to fire and 1 is consumed each time the player uses the bomb, more ammo can be picked through the level.  The ammo for bombs is capped at 10 bombs, picking more bombs ammo will result in a direct gain of 5000 points, the remaining bombs at the end of the level will also add 5000 points to the score without being consumed.
+

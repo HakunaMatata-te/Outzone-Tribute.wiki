@@ -4,6 +4,12 @@ This game, released in 1990, is set in an apocalyptic Earth, who has been invade
 
 As it was previously mentioned, the player takes the role of a cyborg marine. He will encounter many enemies along it's way towards the enemy base, and will have to defeat each level's boss to continue. The enemies you encounter are alien cyborgs, such as their bosses, who are complicated pieces of alien machinery. Along the levels you can find various "metallic" walls, trucks, and sceneries, adding that "alien base" sort of feeling to the game. No concept art of the game was found, sadly, so it can't therefore be displayed.
 
+# Level Art
+
+The game starts out with the main character landing in a jungle-like landscape. Scattered over the terrain there are pieces of metal shrapnel and metallic walls or structures here and there, but very few. As you make progress in the game, more and more metallic elements will be added to the scene, especially when you reach the boss of each level, who is usually set in an austere, very futuristic environment. As the main character proceeds deeper into the enemy's bases, the environment gets darker and darker, and more artificial elements (turrets, trucks, machinery walls...) are added to the game scenery, making everything more alien-like. 
+
+The enemy design gets more complex as you advance. The first bosses are quite small and have relatively easy art, whereas the final bosses of the sixth and seventh level, for example, have much more complex art and are composed of more than one sprite layered one on top of the other, since they have mobile parts (a laser sable, a sling...).Predominant colours in this game are of a quite dark tone, except for the bosses that use more lively colours (eg. yellow, red), like some of the enemies. 
+
 # Sprites
 
 ## Character Sprites

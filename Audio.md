@@ -51,7 +51,7 @@
 * [14 - When the player destroy the big turrets, vehicles...](https://drive.google.com/open?id=0B4VE67xz6BFCSmNEWHo2bGllOWs)
 * [15 - When the shot hit Toaplan's mascot.](https://drive.google.com/open?id=0B4VE67xz6BFCbUxNQ0o5Q1ZaTW8)
 * [16 - ](https://drive.google.com/open?id=0B4VE67xz6BFCZXgzTjdTUjdBZE0)
-* [17 - ](https://drive.google.com/open?id=0B4VE67xz6BFCM1Y2ekpvMWM5SlE)
+* [17 - When the 2nd boss open the turrets.](https://drive.google.com/open?id=0B4VE67xz6BFCM1Y2ekpvMWM5SlE)
 * [18 - ](https://drive.google.com/open?id=0B4VE67xz6BFCdThlV2Z1VllkdlU)
 * [19 - ](https://drive.google.com/open?id=0B4VE67xz6BFCWWtBa21XMXJKR2M)
 * [20 - ](https://drive.google.com/open?id=0B4VE67xz6BFCZks4b2VSM0FOb3c)

@@ -3,6 +3,25 @@
 The game takes place at the year 2097, when the humans can no longer keep up with the alien invasion forces and are sending the best and strongest cyborg soldier to defeat the aliens.  
 This plot is given at the start of the game, but only at the Japanese version. The same happens with the end game text, it is only available at the Japanese version.
 
+
+**Intro cut scene (translated):**
+
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/UI/Initial_text(jpn).JPG) 
+
+*Year 2097 of the Christian era.  
+Finally, humans can no longer control repeated invasions on Earth.  
+As a last resort, the United Nations has commissioned the strongest cyborg soldier
+from the legendary battalion death of the space.*
+
+**Ending cut scene (translated):**
+
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/UI/ending_text(jpn)_01.JPG)                   ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/UI/ending_text(jpn)_02.JPG)
+
+*Well done, Good job. Your mission is accomplished. But...*  
+*You will try to get high-score and challenge to the limit. Dismissed.*
+
+ 
+
 #Gameplay
 
 The game bases the gameplay on a vertical-scrolling run and gun mechanics.   

@@ -2,7 +2,7 @@
 
 ##Flowchart of the game
 
-![]()
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/User%20Interface/Flowchart.png)
 
 ###Interface Functions
 

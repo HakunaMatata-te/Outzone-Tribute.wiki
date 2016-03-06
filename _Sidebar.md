@@ -14,5 +14,13 @@
 * [User Interface](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface)
 
 * [Art](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art)
+  *[Mood Analysis]
+  *[Sprites](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#sprites)
+      *[Character Sprites](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#character-sprites)
+      *[Weapon Shots Sprites](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#weapon-shots-sprites)
+      *[Bad Guys Sprites](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#bad-guys-sprites)
+      *[Bosses Sprites](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#bosses-sprites)
+      *[Super Bomb Sprite Sequence](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#super-bomb-sprite-sequence)
+  *[Level Art]
 
 * [Audio](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Audio)

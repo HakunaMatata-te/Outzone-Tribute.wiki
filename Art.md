@@ -1,32 +1,38 @@
 # Sprites
+
 ## Character Sprites
+
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Player/Character%20sprites.png)
  > All character sprites are present in this image. As shown, the most sprites belong to when the player has the "small" weapon equipped, because even though with both weapons you can move diagonally, only the small weapon has sprites for when you move diagonally/turn up or down/switch from left to right. The other weapon doesn't have that much sprites.
+
 ---
 
 ## Weapon Shots Sprites
+
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Explosions/Weapon%20shots.png)
- > These are all the effects of the weapons, plus the power ups, present in the game. 
+ > These are all the effects of the weapons, plus the power ups, present in the game.
+ 
 ---
 
 ## Bosses Sprites
+
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/bos1.png)
  > Boss - Lvl. 1
 ---
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss3.png)
-> Boss - Lvl. 3
+ > Boss - Lvl. 3
 ---
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss4.png)
- > Boss - Lvl. 4
+  > Boss - Lvl. 4
 ---
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss5.png)
- > Boss - Lvl. 5
+  > Boss - Lvl. 5
 ---
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss6.png)
- > Boss - Lvl. 6
+  > Boss - Lvl. 6
 ---
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss7.png)
- > Boss - Lvl. 7
+  > Boss - Lvl. 7
 ---
 
 ## Explosion Sprites (Objects)

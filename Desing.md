@@ -123,8 +123,8 @@ Unlike the first 3 bosses when this boss is defeated it will disappear form the 
  > Boss fight(right), Boss stage 2 (middle), Boss sprite(left)
 
 The fifth boss fight happens in a mid air platform that restricts the player movement to a quarter of the screen.  
-This fight happens in 2 stages, the first one the boss will fire bullets through 2 canons, one at each side. The player has to hit and destroy those canons to advance.   
-Once the canons have been destroyed the center of the boss will break revealing a missile launcher, during this stage the boss will continuously fire missiles that will pursue the player. During this stage various minor enemies will appear during the fight.   
+When the boss appears it consists of a spaceship with 2 canons at each side, the player can destroy those canons to make the fight easier, destroying both canons before the center cover will result on an automatic destruction of that cover and a direct jump to the second stage of the fight.  
+The player has to destroy the central cover of the ship by firing at it or destroying both canons, once that is done the cover will explode revealing a missile launcher, once that happens the boss will constantly fire missiles that will peruse the player. The player must then hit the missile launcher or the canons to damage the boss (even if the canons are destroyed the damage will still be inflict).  
 Like the fourth boss once the boss it's killed it will disappear.
 
 ###Sixth boss
@@ -142,4 +142,4 @@ Like the first boss when the robot is killed it will explode leaving a mark of t
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss7.png)
  > Boss fight(right), Boss stage 2 (middle), Boss sprite(left)
 
-Description
+The seventh boss is the final boss of the game

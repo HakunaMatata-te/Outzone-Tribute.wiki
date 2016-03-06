@@ -65,6 +65,6 @@
 * [28 - When the player keep before throw the super ball.](https://drive.google.com/open?id=0B4VE67xz6BFCX1Fienhod1R0NTQ)
 * [29 - When the player hit the bosses and some vehicles.](https://drive.google.com/open?id=0B4VE67xz6BFCX3RhN1hxWDFmYkk)
 * [30 - Energy restore when the player wins any chapter.](https://drive.google.com/open?id=0B4VE67xz6BFCSEl0Z1hZQ1VyNW8)
-* [31 - ](https://drive.google.com/open?id=0B4VE67xz6BFCRmd2Rl9HTUNDMXM)
+* [31 - WHen the player input a letter at score.](https://drive.google.com/open?id=0B4VE67xz6BFCRmd2Rl9HTUNDMXM)
 * [32 - ](https://drive.google.com/open?id=0B4VE67xz6BFCRGxZMHdqcndFWEU)
 * [33 - ](https://drive.google.com/open?id=0B4VE67xz6BFCdEFidEtxOG1sTWs)

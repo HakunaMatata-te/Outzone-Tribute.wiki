@@ -1,6 +1,8 @@
 # Mood Analysis
 
+This game, released in 1990, is set in an apocalyptic Earth, who has been invaded by the strongest alien forces, the aliens from planet Waogira. OutZone is a clearly sci-fi arcade game, since in those years this topic was quite popular. Cyborgs, robots and aliens are popular in these types of games, as well as sceneries featuring alien bases, a lot of metal constructions, sometimes wastelands, etc, and we can clearly see this in our game. 
 
+As it was previously mentioned, the player takes the role of a cyborg marine. He will encounter many enemies along it's way towards the enemy base, and will have to defeat each level's boss to continue. The enemies you encounter are alien cyborgs, such as their bosses, who are complicated pieces of alien machinery. Along the levels you can find various "metallic" walls, trucks, and sceneries, adding that "alien base" sort of feeling to the game. No concept art of the game was found, sadly, so it can't therefore be displayed.
 
 # Sprites
 

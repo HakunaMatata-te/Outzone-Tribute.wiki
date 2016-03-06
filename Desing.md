@@ -67,7 +67,8 @@ Already available at the start of the game, they act as an alternative weapon an
 |![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Super%20burner.jpg)|Change the weapon to the Super Burner.|
 |![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Speed%20up.jpg)|Increases the player speed.|
 |![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Shield.jpg)|Shields up the player making him immune to the next hit he receives.|
-|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Energy%20extend.jpg)|Extends the energy bar and fills it completely.|
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Energy%20extend.jpg)|Extends the energy bar and fills it completely.|  
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/1UP.jpg)|Gives one more live to the player.|
 
 
 #Enemies

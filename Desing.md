@@ -111,7 +111,11 @@ Similar to the second boss, when this boss is killed only the center will explod
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss4.png)
  > Boss fight(right), Boss form 2 (middle), Boss sprite(left)
 
-Description
+This fourth boss has 2 diferent forms and will change between them during the battle.  
+At the start of the fight this boss appear with a green armour, in this form the boss is immune and will shot 4 bullets that will explode in diferent shots spreading in a circular radius when the player destroys them or when they reach the bottom of the screen.   
+After those four shots the armour will be lifted and the core of the boss will be revealed surrounded by 8 spining blades, hitting this core will be the only way to damage the boss. The blades will act as an armour and the player is only able to hit his boss when the blades spread across the screen, this blades will spread and come back to their original place one time, after this happens the armour will reappear, giving the boss his initial form. This cicle will continue until the boss is defeated.   
+Unlike the first 3 bosses when this boss is defeated it will disappear form the screen without leaving any mark from the fight.
+
 
 ###Fifth boss
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_05.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_stage2_05.JPG)

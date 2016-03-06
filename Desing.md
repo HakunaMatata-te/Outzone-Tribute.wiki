@@ -84,7 +84,7 @@ Already available at the start of the game, they act as an alternative weapon an
 |![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Super%20burner.jpg)|Change the weapon to the Super Burner.|
 |![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Speed%20up.jpg)|Increases the player speed.|
 |![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Shield.jpg)|Shields up the player making him immune to the next hit he receives.|
-|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Energy%20extend.jpg)|Extends the energy bar and fills it completely.|  
+|![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/Energy%20extend.jpg)|Extends the energy bar and fills it completely.|
 |![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Power%20ups/1UP.jpg)|Gives one more live to the player.|
 
 
@@ -105,8 +105,6 @@ Out zone has a lot of diferent enemies through all the levels, most of them thou
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Mechanical_structure_resized.JPG)|**Mechanical structure:** Piece of wall with turrets attached to it, shoots different tipes of bullets.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/worm_unit.JPG)|**Worm:**Worm formed of little pieces that shots normal shots from every part of his body, when any part of the body is killed all the worm will explode.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/mechanical_worm_head.JPG) ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/mechanical_worm_body.JPG)|**Mechanical worm:**Similar to the worm, will only shot from the head and shots a triple bullet. Unlike the worm above when a body part is killed the body will shrink but the other parts will keep atacking the player.|
-
-
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Ground_missile%20launcher.JPG)|**Ground missile launcher:**Ground structure that fires pursuing missiles to the player, acts as a wall.|
 
 

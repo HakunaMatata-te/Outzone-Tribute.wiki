@@ -20,7 +20,7 @@ from the legendary battalion death of the space.*
 *Well done, Good job. Your mission is accomplished. But...*  
 *You will try to get high-score and challenge to the limit. Dismissed.*
 
-#Analysis of each level
+#Level Analysis
 
 The will of the game it is to destroy aliens and Survive As you get into the enemy fortress, of course the difficulty increases as you progress.
 
@@ -29,7 +29,15 @@ At level one, the difficulty is quite low except the final boss, which always pr
 This level represents the fields outside the enemy fortress and therefore the map looks like a deserted battlefield with ships destroyed and enemy cyborgs patrolling the area. Movement and shooting speed of these basic units are very slow and with long pauses between shots. The units have already defined move patterns and they can be easily avoided.
 
 Items and power ups are pretty common drops, especially Weapon Change, Energy, ammunition Bombers and Weapons power ups, allowing the player to quickly recover the Firepower of His weapons in case of death. With that in mind, the first level has the difficulty of “easy”.
- 
+
+####Level 2:
+At the second level, El last boss difficulty increases a bit, but not only the boss is stronger, at this level, the total difficulty increases a lot because of land by which the player must move. In this level you can find paths between cliffs like bridges between two lands, and you must follow the small path among them while the enemies pursue and shot you from the other path. Enemies appear in ambushes or they wait behind barriers to surprise you. Also a bunch of new enemies appear, some of them fire multiple shoots, others have higher movement speed that difficult it’s annihilation.
+
+Items and power ups appearing on this level remain the same with similar drop rate, but in addition to previous level ones, there are new items called SP which provide you with special abilities like flamethrowers, give you a shield or increase your speed.
+
+Because of that, the difficulty of this level rises significantly and change to be Normal / Hard.
+
+These increases in difficulty if repeated up to extreme difficulty in later levels.
 
 #Gameplay
 

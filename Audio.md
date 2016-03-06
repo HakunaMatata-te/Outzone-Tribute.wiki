@@ -14,8 +14,6 @@
 
  *  Amplified Mono (one channel)
 
- * YM3812 (@ 3.5 MHz)
-
 
 ## Music
 

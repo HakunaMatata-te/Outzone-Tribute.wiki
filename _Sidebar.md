@@ -1,7 +1,8 @@
 * [Home](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki)
 
-* [Game Analysis](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis)
-  * [Level Analysis]
+* [General Analysis](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis)
+  * [Genre](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis#genre)
+  * [History](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis#History)
 
 * [Design](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing)
   * [Plot](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#plot)

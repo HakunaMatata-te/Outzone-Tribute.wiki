@@ -44,7 +44,7 @@
 * [7 - ](https://drive.google.com/open?id=0B4VE67xz6BFCVndrdUZacGhQQ1U)
 * [8 - When the player take the power up or change weapon.](https://drive.google.com/open?id=0B4VE67xz6BFCU0FhX2xkdkZVNGs)
 * [9 - When the player take the energy.](https://drive.google.com/open?id=0B4VE67xz6BFCT0F6YWpoLWZid1U)
-* [10 - ](https://drive.google.com/open?id=0B4VE67xz6BFCNi01UEs5S2ZoTTg)
+* [10 - When the player throw the super ball.](https://drive.google.com/open?id=0B4VE67xz6BFCNi01UEs5S2ZoTTg)
 * [11 - ](https://drive.google.com/open?id=0B4VE67xz6BFCaGpSSUxIX1J6TFE)
 * [12 - ](https://drive.google.com/open?id=0B4VE67xz6BFCSFEzRlJJTWx1Z1E)
 * [13 - Death of the enemies and small turrets.](https://drive.google.com/open?id=0B4VE67xz6BFCMWt5VjJCbmd2Qms)

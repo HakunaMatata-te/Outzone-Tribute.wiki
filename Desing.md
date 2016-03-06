@@ -37,7 +37,7 @@ Items and power ups appearing on this level remain the same with similar drop ra
 
 Because of that, the difficulty of this level rises significantly and change to be Normal / Hard.
 
-These increases in difficulty if repeated up to extreme difficulty in later levels.
+These increases in difficulty repeated up to extreme difficulty in later levels.
 
 #Gameplay
 

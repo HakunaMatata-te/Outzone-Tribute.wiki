@@ -85,3 +85,41 @@ Each tank will constantly fire slow big bullet to the player..
 Each tank is an individual unit, meaning that the player has to kill each tank one by one, each time the player kills one tank the remaining tanks will shot with an increased pace, making the last tank a lot more difficult than the first one.
 
 ###Second boss
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_02.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_defeated_02.JPG)
+ > Boss fight(right), Boss defeated (left)
+
+Description
+
+
+###Third boss
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_03.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_defeated_03.JPG)   ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss3.png)
+ > Boss fight(right), Boss defeated (middle), Boss sprite(left)
+
+Description
+
+###Fourth boss
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_04.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_04_second_form.JPG)
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss4.png)
+ > Boss fight(right), Boss form 2 (middle), Boss sprite(left)
+
+Description
+
+###Fifth boss
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_05.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_stage2_05.JPG)
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss5.png)
+ > Boss fight(right), Boss stage 2 (middle), Boss sprite(left)
+
+Description
+
+###Sixth boss
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_06.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_defeated_06.JPG)   ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss6.png)
+ > Boss fight(right), Boss defeated (middle), Boss sprite(left)
+
+Description
+
+###Seventh boss
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_07.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_stage2_07.JPG)
+![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss7.png)
+ > Boss fight(right), Boss stage 2 (middle), Boss sprite(left)
+
+Description

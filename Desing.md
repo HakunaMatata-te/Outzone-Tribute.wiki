@@ -20,6 +20,15 @@ from the legendary battalion death of the space.*
 *Well done, Good job. Your mission is accomplished. But...*  
 *You will try to get high-score and challenge to the limit. Dismissed.*
 
+#Analysis of each level
+
+The will of the game it is to destroy aliens and Survive As you get into the enemy fortress, of course the difficulty increases as you progress.
+
+Level 1:
+At level one, the difficulty is quite low except the final boss, which always presents a great challenge.  
+This level represents the fields outside the enemy fortress and therefore the map looks like a deserted battlefield with ships destroyed and enemy cyborgs patrolling the area. Movement and shooting speed of these basic units are very slow and with long pauses between shots. The units have already defined patterns of displacement and they can be easily avoided.
+
+Items and power ups are pretty common drops, especially Weapon Change, Energy, ammunition Bombers and Weapons power ups, allowing the player to quickly recover the Firepower of His weapons in case of death. With that in mind, the first level has the difficulty of “easy”.
  
 
 #Gameplay

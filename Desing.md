@@ -100,7 +100,11 @@ When the boss is killed its center will explode making a path for the player, bu
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_03.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_defeated_03.JPG)   ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss3.png)
  > Boss fight(right), Boss defeated (middle), Boss sprite(left)
 
-Description
+The third boss is similar to the second one, it has one hidden orb, two laser weapons at the sides and two gates that will spawn minor enemies.  
+In this boss the lasers at both sides are immune and will only shot one time each, but each shot will destroy a part of the ground, leaving lava at that place and reducing the fighting area.   
+The enemies will spawn constantly, and as the boss life decreases the frequency the enemies are spawned will increase.  
+When the orb shows this boss will shot 2 fast big bullets, the speed of this bullets is increased as the boss losses life.  
+Similar to the second boss, when this boss is killed only the center will explode leaving both sides as a wall.
 
 ###Fourth boss
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_04.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_04_second_form.JPG)

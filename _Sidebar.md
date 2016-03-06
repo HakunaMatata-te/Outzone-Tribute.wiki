@@ -37,3 +37,5 @@
       * [Super Bomb Sprite Sequence](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#super-bomb-sprite-sequence)
 
 * [Audio](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Audio)
+ * [Music](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Audio#music)
+ * [FX](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Audio#fx)

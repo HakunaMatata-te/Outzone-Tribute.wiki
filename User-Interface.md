@@ -13,5 +13,5 @@
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/UI/oz_intro.png)
 
 **Game introduction:** Animation prior to the game that places the player at the battlefield.
-**Gameplay: ** where the game happens. During the game you have a monitor at the top of the screen where the player information is displayed: remaining lives, player's name, your own score and best total score. At the bottom of the screen shows another monitor the bombs ammunition of each player. In addition the remaining space shows the level screen where the player is.
+**Gameplay:** where the game happens. During the game you have a monitor at the top of the screen where the player information is displayed: remaining lives, player's name, your own score and best total score. At the bottom of the screen shows another monitor the bombs ammunition of each player. In addition the remaining space shows the level screen where the player is.
 **Gameover:** when the user lose all the lives, the gameover screen appears and if the total score is higher than 0 the user can save it. After that, the user can continue from last checkpoint with reset stats or go back to the begining (leaderboard).

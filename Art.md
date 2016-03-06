@@ -4,7 +4,7 @@
 ---
 
 ## Weapon Shots Sprites
-![](https://github.com/HakunaMatata-te/Outzone-Tribute/tree/master/Art%20-%20Sprites)
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Explosions/Weapon%20shots.png)
 ---
 
 ## Bosses Sprites

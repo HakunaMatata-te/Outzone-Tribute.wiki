@@ -83,7 +83,8 @@ Already available at the start of the game, they act as an alternative weapon an
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Big_turret_resized.JPG)|**Biger turret:** Fires big bullets to the player.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/truck_resized.JPG)|**Truck:** Spawns enemies while it's on the screen.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Missile_tank.JPG)|**Missile tank:**Shoots missiles in a straight lain towards the bottom of the screen.|
-|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank.JPG)![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank_red.JPG)|**Shooting tank:**|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank.JPG)![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank_red.JPG)|**Shooting tank:**Similar to the foot soldier shoots bullets to the player, the differences are that it moves faster, its tougher and can shoot more than one bullet at the same time.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Mechanical_structure_resized.JPG)|**Mechanical structure:** Piece of wall with turrets attached to it, shoots different tipes of bullets.|
 
 
 ##Bosses

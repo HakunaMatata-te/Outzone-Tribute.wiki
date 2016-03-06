@@ -34,7 +34,7 @@
 
 ## FX
 
-* [1 - ](https://drive.google.com/open?id=0B4VE67xz6BFCZWtRV21IWVVRVU0)
+* [1 - Player life up](https://drive.google.com/open?id=0B4VE67xz6BFCZWtRV21IWVVRVU0)
 * [2 - When the player death.](https://drive.google.com/open?id=0B4VE67xz6BFCclNKc25ITUFPdlU)
 * [3 - ](https://drive.google.com/open?id=0B4VE67xz6BFCdk9CUnVVSzFQbEU)
  * [3.1 - ](https://drive.google.com/open?id=0B4VE67xz6BFCYVJTRFJwOURXTVk)

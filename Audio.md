@@ -49,7 +49,7 @@
 * [12 - ](https://drive.google.com/open?id=0B4VE67xz6BFCSFEzRlJJTWx1Z1E)
 * [13 - Death of the enemies and small turrets.](https://drive.google.com/open?id=0B4VE67xz6BFCMWt5VjJCbmd2Qms)
 * [14 - When the player destroy the big turrets.](https://drive.google.com/open?id=0B4VE67xz6BFCSmNEWHo2bGllOWs)
-* [15 - ](https://drive.google.com/open?id=0B4VE67xz6BFCbUxNQ0o5Q1ZaTW8)
+* [15 - When the shot hit Toaplan's mascot.](https://drive.google.com/open?id=0B4VE67xz6BFCbUxNQ0o5Q1ZaTW8)
 * [16 - ](https://drive.google.com/open?id=0B4VE67xz6BFCZXgzTjdTUjdBZE0)
 * [17 - ](https://drive.google.com/open?id=0B4VE67xz6BFCM1Y2ekpvMWM5SlE)
 * [18 - ](https://drive.google.com/open?id=0B4VE67xz6BFCdThlV2Z1VllkdlU)

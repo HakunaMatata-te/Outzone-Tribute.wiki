@@ -18,7 +18,7 @@
 
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/User%20Interface/FirstAnimation.PNG)
 
-**Gameplay:** where the game happens. During the game you have a monitor at the top of the screen where the player information is displayed: remaining lives, player's name, your own score and best total score. At the bottom of the screen shows another monitor the bombs ammunition of each player. In addition the remaining space shows the level screen where the player is.
+**Gameplay:** where the game happens. During the game you have a monitor at the top of the screen where the player information is displayed: remaining lives, player's name, energy, your own score and best total score. At the bottom of the screen shows another monitor the bombs ammunition of each player. In addition the remaining space shows the level screen where the player is.
 
 ![]()
 

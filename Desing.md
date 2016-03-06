@@ -75,6 +75,17 @@ Already available at the start of the game, they act as an alternative weapon an
 
 ##Regular
 
+
+|Image|Description|
+|---|---|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Foot%20soldier.JPG) ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Foot_soldier_red.JPG)|**Foot soldier:**                                                                                                          The most basic soldier of the game, it moves around the screen shooting the player with basic bullets.| 
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/minor%20turret.JPG)|**Minor turret:** Fires simple bullets to the player, unable to move.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Big_turret_resized.JPG)|**Biger turret:** Fires big bullets to the player.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/truck_resized.JPG)|**Truck:** Spawns enemies while it's on the screen.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Missile_tank.JPG)|**Missile tank:**Shoots missiles in a straight lain towards the bottom of the screen.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank.JPG)![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank_red.JPG)|**Shooting tank:**|
+
+
 ##Bosses
 
 ###First boss

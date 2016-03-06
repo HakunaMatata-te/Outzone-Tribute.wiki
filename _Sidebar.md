@@ -6,7 +6,7 @@
 
 * [Design](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing)
   * [Plot](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#plot)
-  * [Analysis of each level](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#analysis-of-each-level)
+  * [Level Analysis](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#analysis-of-each-level)
   * [Gameplay](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#gameplay)
   * [Weapons](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#weapons)
       * [Main Weapons](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#main-weapons)

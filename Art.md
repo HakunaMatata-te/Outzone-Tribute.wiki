@@ -10,6 +10,8 @@ The game starts out with the main character landing in a jungle-like landscape. 
 
 The enemy design gets more complex as you advance. The first bosses are quite small and have relatively easy art, whereas the final bosses of the sixth and seventh level, for example, have much more complex art and are composed of more than one sprite layered one on top of the other, since they have mobile parts (a laser sable, a sling...).Predominant colours in this game are of a quite dark tone, except for the bosses that use more lively colours (eg. yellow, red), like some of the enemies. 
 
+The level tileset has been sorted into different files extracted from the application, which can be found by following this link: https://github.com/HakunaMatata-te/Outzone-Tribute/tree/master/Art%20-%20Sprites/Map%20Tiles
+
 # Sprites
 
 ## Character Sprites

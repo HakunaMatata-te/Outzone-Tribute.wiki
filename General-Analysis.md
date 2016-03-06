@@ -1,5 +1,5 @@
 ##Genre
-Out zone is a vertical-scrolling run and gun (Scrolling Shooter), an 2D game which the player control a hero who destroy all enemies, he need to make new high-score, the game is endless.
+Out zone is a vertical-scrolling run and gun (Scrolling Shooter), an 2D game that puts the player in control of a cyborg soldier with the mission to destroy the invasive alien forces an save the earth. The game consists of 7 diferent levels, making and endless loop.
 
 ##History
 

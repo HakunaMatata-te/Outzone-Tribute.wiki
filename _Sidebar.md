@@ -7,6 +7,8 @@
 * [Design](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing)
   * [Plot](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#plot)
   * [Level Analysis](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#level-analysis)
+      * [Level 1](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#level-1)
+      * [Level 2](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#level-2)
   * [Gameplay](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#gameplay)
   * [Weapons](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#weapons)
       * [Main Weapons](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#main-weapons)
@@ -22,6 +24,7 @@
          * [Fifth boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#fifth-boss)
          * [Sixth boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#sixth-boss)
          * [Seventh boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#seventh-boss)
+ * [Neutral NPC](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#neutral-npc)
 
 * [User Interface](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface)
   * [Flowchart of the Game](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface#flowchart-of-the-game)

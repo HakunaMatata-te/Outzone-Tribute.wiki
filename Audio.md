@@ -38,7 +38,7 @@
 * [2 - When the player dies](https://drive.google.com/open?id=0B4VE67xz6BFCclNKc25ITUFPdlU)
 * [3 - ](https://drive.google.com/open?id=0B4VE67xz6BFCdk9CUnVVSzFQbEU)
  * [3.1 - ](https://drive.google.com/open?id=0B4VE67xz6BFCYVJTRFJwOURXTVk)
-* [4 - ](https://drive.google.com/open?id=0B4VE67xz6BFCWTBBNUlGdDdlOFU)
+* [4 - When the player fall.](https://drive.google.com/open?id=0B4VE67xz6BFCWTBBNUlGdDdlOFU)
 * [5 - Letter movement of intro Out Zone and when the player takes the SP.](https://drive.google.com/open?id=0B4VE67xz6BFCaGdzRHBrR284czA)
 * [6 - When the player catches the Super Bomb.](https://drive.google.com/open?id=0B4VE67xz6BFCQUtDckhhTm4tX1U)
 * [7 - Additional point given by bombs when the Player already has 10 of them.](https://drive.google.com/open?id=0B4VE67xz6BFCVndrdUZacGhQQ1U)

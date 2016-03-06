@@ -79,6 +79,9 @@ Already available at the start of the game, they act as an alternative weapon an
 ###First boss
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/First_boss_resized.JPG)    ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/First_boss_defeated_resized.JPG)   ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/bos1.png)    
  > Boss fight(right), Boss defeated (middle), Boss sprite(left)
+
 The first boss consists of 4 copies of the same major enemy that seems to be an alien tank.  
-Each tank will constantly fire slow big bullet to the player, when the tank is at low life flames would appear over him, when this happens the delay between shots will be reduced.  
-Each tank is an individual unit, meaning that the player has to kill each tank one by one.
+Each tank will constantly fire slow big bullet to the player..  
+Each tank is an individual unit, meaning that the player has to kill each tank one by one, each time the player kills one tank the remaining tanks will shot with an increased pace, making the last tank a lot more difficult than the first one.
+
+###Second boss

@@ -82,13 +82,18 @@ Already available at the start of the game, they act as an alternative weapon an
 
 The first boss consists of 4 copies of the same major enemy that seems to be an alien tank.  
 Each tank will constantly fire slow big bullet to the player..  
-Each tank is an individual unit, meaning that the player has to kill each tank one by one, each time the player kills one tank the remaining tanks will shot with an increased pace, making the last tank a lot more difficult than the first one.
+Each tank is an individual unit, meaning that the player has to kill each tank one by one, each time the player kills one tank the remaining tanks will shot with an increased pace, making the last tank a lot more difficult than the first one.   
+When a tank is killed a destruction mark will be placed at the same place it was killed.
 
 ###Second boss
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_02.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_defeated_02.JPG)
  > Boss fight(right), Boss defeated (left)
 
-Description
+The second boss consists of a giant tank with two hidden mini-guns at both sides, a hidden orb at the center and below it a mechanical door.   
+The mini-guns will periodically appear to shot vertically towards the bottom of the screen, when that occurs the player can shot at them and if enough damage is dealt te mini-guns will explode. This makes no damage to the boss and it's just a way to make the fight easier.  
+This boss will also periodically spawn minor tanks through the door at the center.  
+To damage and kill the boss the player must wait for the boss to show the hidden orb at the center and shot it, note that when that happens the orb will fire two worms of bullets that will go spinning towards the bottom of the screen.   
+When the boss is killed its center will explode making a path for the player, but both sides will remain acting as a wall.
 
 
 ###Third boss

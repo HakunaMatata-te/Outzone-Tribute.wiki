@@ -181,3 +181,12 @@ It has 2 lightsaber weapons at both sides that can be destroyed by firing at the
 Unlike the fifth boss destroying the side weapons won't destroy the center covert, it will just lower the boss damage output.  
 This boss will constantly fire a little worm of shots from the center, when the player destroys the center cover an orb will be seen and it will start to shot simple bullet to the player.   
 At killing this boss the screen will fade to black to show the end game text and then loop to the start of the game.
+
+#Neutral NPC
+
+|Image|Description|
+|---|---|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Neutral%20NPC/Toplan_pet.JPG)|**Pipiru:**The Toaplan pet, will appear when you shot to a rock hole at level one. If you can keep it alive until the first boss it will add 40000 to your score, if killed before it will only add 5000 to the score, can only be killed by player shots(it will block them).|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Neutral%20NPC/Slider.JPG)|**Slider:**Will pass across the screen very fast from left to right, if you are able to destroy it before it disappears it will give 5000 for each tile travelled.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Neutral%20NPC/Sky_shark.JPG)|**Sky shark unit:**When certain conditions are met at the start of level 2 a squadron of 6 Sky shark planes from another Toaplan game will appear helping the player by shooting shots forward, each ship will die if the enemy applies enough damage to it, the ships will also de-spawn when the level boss is reached.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Neutral%20NPC/Truxton_ship.JPG)|**Truxton ship:**Appears if the player arrives at the start of level 4 with exactly 7 bombs. Will shot a level 1 three-way shot damaging the enemies and will also block enemy bullets, will also de-spawn when the level boss is reached.|

@@ -1,7 +1,7 @@
 * [Home](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki)
 
 * [General Analysis](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis)
-  * [Genre](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis#genre)
+  * [General view](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis#genre)
   * [History](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/General-Analysis#History)
 
 * [Design](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing)

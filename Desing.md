@@ -131,7 +131,11 @@ Like the fourth boss once the boss it's killed it will disappear.
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_06.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_defeated_06.JPG)   ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss6.png)
  > Boss fight(right), Boss defeated (middle), Boss sprite(left)
 
-Description
+The sixth boss consists of a giant robot with 4 arms and a blue orb at the center.  
+This boss will keep walking back and forwards while one of the four arms (the closest one to the player) will extend trying to reach the player.  
+Between each arm extension the head will open revealing an orb that will shot 7 bullets in a circle towards the player, the player must shot the boss while the orb is shown otherwise it will not inflict any damage.  
+Like the first boss when the robot is killed it will explode leaving a mark of the battle at the ground.
+
 
 ###Seventh boss
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_07.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_stage2_07.JPG)

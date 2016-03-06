@@ -53,7 +53,7 @@
 * [16 - ](https://drive.google.com/open?id=0B4VE67xz6BFCZXgzTjdTUjdBZE0)
 * [17 - When the 2nd boss open the turrets.](https://drive.google.com/open?id=0B4VE67xz6BFCM1Y2ekpvMWM5SlE)
 * [18 - Shot Lasers Chapter 3](https://drive.google.com/open?id=0B4VE67xz6BFCdThlV2Z1VllkdlU)
-* [19 - ](https://drive.google.com/open?id=0B4VE67xz6BFCWWtBa21XMXJKR2M)
+* [19 - Shot of the 6th boss.](https://drive.google.com/open?id=0B4VE67xz6BFCWWtBa21XMXJKR2M)
 * [20 - ](https://drive.google.com/open?id=0B4VE67xz6BFCZks4b2VSM0FOb3c)
 * [21 - When the laser of 3rd boss hit the ground.](https://drive.google.com/open?id=0B4VE67xz6BFCbFRGNVFvcUk0cTA)
 * [22 - When the ground of 3rd boss fall.](https://drive.google.com/open?id=0B4VE67xz6BFCLXhnV1hPYTZDakE)

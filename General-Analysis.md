@@ -13,4 +13,5 @@ Outzone was released worldwide the year 1990, was created by Toaplan developer, 
 **Source links**:
 
 [Out Zone at wikipedia](https://en.wikipedia.org/wiki/Out_Zone)
+
 [Out Zone at arcade museum](http://www.arcade-museum.com/O/Out_Zone.html)

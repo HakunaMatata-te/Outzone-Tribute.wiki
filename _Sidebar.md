@@ -23,7 +23,8 @@
          * [Seventh boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#seventh-boss)
 
 * [User Interface](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface)
-  *[Flowchart of the Game](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface#flowchart-of-the-game)
+  * [Flowchart of the Game](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface#flowchart-of-the-game)
+      * [Interface Functions](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface#interface-functions)
 
 * [Art](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art)
   * [Mood Analysis](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Art#mood-analysis)

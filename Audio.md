@@ -63,7 +63,7 @@
 * [26 - ](https://drive.google.com/open?id=0B4VE67xz6BFCNmJ6RXNtS2Nxbmc)
 * [27 - ](https://drive.google.com/open?id=0B4VE67xz6BFCTkFuem81eVVZNG8)
 * [28 - When the player keep before throw the super ball.](https://drive.google.com/open?id=0B4VE67xz6BFCX1Fienhod1R0NTQ)
-* [29 - ](https://drive.google.com/open?id=0B4VE67xz6BFCX3RhN1hxWDFmYkk)
+* [29 - When the player hit the first boss.](https://drive.google.com/open?id=0B4VE67xz6BFCX3RhN1hxWDFmYkk)
 * [30 - ](https://drive.google.com/open?id=0B4VE67xz6BFCSEl0Z1hZQ1VyNW8)
 * [31 - ](https://drive.google.com/open?id=0B4VE67xz6BFCRmd2Rl9HTUNDMXM)
 * [32 - ](https://drive.google.com/open?id=0B4VE67xz6BFCRGxZMHdqcndFWEU)

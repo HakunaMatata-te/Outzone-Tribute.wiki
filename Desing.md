@@ -92,20 +92,22 @@ Already available at the start of the game, they act as an alternative weapon an
 
 ##Regular
 
+Out zone has a lot of diferent enemies through all the levels, most of them though share the same mechanics and using a different sprite an a slight tweak at their moves they act as new enemies. In the table below there is a summary of the most diferent mechanics that we found. 
 
 |Image|Description|
 |---|---|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Foot%20soldier.JPG) ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Foot_soldier_red.JPG)|**Foot soldier:**                                                                                                          The most basic soldier of the game, it moves around the screen shooting the player with basic bullets.| 
-|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/minor%20turret.JPG)|**Minor turret:** Fires simple bullets to the player, unable to move.|
-|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Big_turret_resized.JPG)|**Biger turret:** Fires big bullets to the player.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/minor%20turret.JPG)|**Minor turret:** Fires simple bullets to the player, unable to move, acts as a wall.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Big_turret_resized.JPG)|**Biger turret:** Fires big bullets to the player, acts as a wall.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/truck_resized.JPG)|**Truck:** Spawns enemies while it's on the screen.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Missile_tank.JPG)|**Missile tank:**Shoots missiles in a straight lain towards the bottom of the screen.|
-|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank.JPG)![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank_red.JPG)|**Shooting tank:**Similar to the foot soldier shoots bullets to the player, the differences are that it moves faster, its tougher and can shoot more than one bullet at the same time.|
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank.JPG)![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Shoting_tank_red.JPG)|**Shooting tank:**Similar to the foot soldier shoots bullets to the player, the differences are that it moves faster and its tougher. At higher levels the shooting tank can acquire armour or change the types of bullets.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Mechanical_structure_resized.JPG)|**Mechanical structure:** Piece of wall with turrets attached to it, shoots different tipes of bullets.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/worm_unit.JPG)|**Worm:**Worm formed of little pieces that shots normal shots from every part of his body, when any part of the body is killed all the worm will explode.|
 |![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/mechanical_worm_head.JPG) ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/mechanical_worm_body.JPG)|**Mechanical worm:**Similar to the worm, will only shot from the head and shots a triple bullet. Unlike the worm above when a body part is killed the body will shrink but the other parts will keep atacking the player.|
-|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Missile_ship.JPG)|**Missile ship:**Small spaceship that fires pursuing missiles at the player while moving through the screen.|
-|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Ground_missile%20launcher.JPG)|**Ground missile launcher:**Ground structure that fires pursuing missiles to the player.|
+
+
+|![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Minor%20enemies%20screenshots/Ground_missile%20launcher.JPG)|**Ground missile launcher:**Ground structure that fires pursuing missiles to the player, acts as a wall.|
 
 
 ##Bosses

@@ -50,6 +50,8 @@ The player will die if any enemy or projectile hits him, and if there's the case
 The game is divided in 7 stages each one of them has a boss that has to be beaten to advance further, just before entering each boss-fight it can be seen a message wrote on the ground indicating which boss it is. 
 Defeating all 7 bosses will restart the game with increased difficulty, this will only happen one time, if all the bosses are defeated a second time the game will maintain the difficulty, making and endless loop.
 
+####Controls:
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Controls_Out_Zone_-_1990_-controls.png)
 
 #Weapons
 

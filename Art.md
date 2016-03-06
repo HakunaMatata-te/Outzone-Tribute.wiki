@@ -17,26 +17,32 @@
 ## Bosses Sprites
 
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/bos1.png)
+
  > Boss - Lvl. 1
 ---
 
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss3.png)
+
  > Boss - Lvl. 3
 ---
 
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss4.png)
+
   > Boss - Lvl. 4
 ---
 
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss5.png)
+
   > Boss - Lvl. 5
 ---
 
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss6.png)
+
   > Boss - Lvl. 6
 ---
 
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/Boss7.png)
+
   > Boss - Lvl. 7
 ---
 

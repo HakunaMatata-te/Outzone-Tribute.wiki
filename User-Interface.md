@@ -22,6 +22,14 @@
 
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/User%20Interface/Gameplay.PNG)
 
+When the player goes out of energy or doesn't move for a while a warming will appear for each situation.
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/UI/Go%20ahead.JPG)  
+Icon appearing when the player doesn't move.
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/UI/Energy_empty.JPG)   
+Icon appearing when the energy tank empties.
+
 **Gameover:** when the user lose all the lives, the gameover screen appears and if the total score is higher than 0 the user can save it. After that, the user can continue from last checkpoint with reset stats or go back to the begining (leaderboard).
 
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/User%20Interface/Gameover.PNG)

@@ -122,7 +122,10 @@ Unlike the first 3 bosses when this boss is defeated it will disappear form the 
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss5.png)
  > Boss fight(right), Boss stage 2 (middle), Boss sprite(left)
 
-Description
+The fifth boss fight happens in a mid air platform that restricts the player movement to a quarter of the screen.  
+This fight happens in 2 stages, the first one the boss will fire bullets through 2 canons, one at each side. The player has to hit and destroy those canons to advance.   
+Once the canons have been destroyed the center of the boss will break revealing a missile launcher, during this stage the boss will continuously fire missiles that will pursue the player. During this stage various minor enemies will appear during the fight.   
+Like the fourth boss once the boss it's killed it will disappear.
 
 ###Sixth boss
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_fight_06.JPG)      ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss_defeated_06.JPG)   ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss6.png)

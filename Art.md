@@ -14,6 +14,40 @@
  
 ---
 
+## Bad Guys Sprites 
+
+### Lvl. 1 Enemies
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Enemies/Blue%20baddies.png)
+ > Blue enemies
+
+---
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Enemies/Green%20baddies.png)
+ > Green enemies 
+
+---
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Enemies/Red%20baddies%20(baddies%20boss).png)
+ > Red enemies (comander of green and blue enemies)
+
+---
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Enemies/Truck.png)
+ > Enemy Truck - spawns previous mentioned enemies
+
+---
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Enemies/Turret.png)
+ > Enemy Turrets - static, fires rounds at player
+
+---
+
+![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Enemies/enemy%20-%20missile.png)
+ > Missile-launching enemies
+
+---
+
 ## Bosses Sprites
 
 ![](https://github.com/HakunaMatata-te/Outzone-Tribute/blob/master/Wiki%20images/Bosses/bos1.png)

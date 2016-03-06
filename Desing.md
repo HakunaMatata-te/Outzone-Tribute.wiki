@@ -142,4 +142,8 @@ Like the first boss when the robot is killed it will explode leaving a mark of t
 ![](https://raw.githubusercontent.com/HakunaMatata-te/Outzone-Tribute/master/Wiki%20images/Bosses/Boss7.png)
  > Boss fight(right), Boss stage 2 (middle), Boss sprite(left)
 
-The seventh boss is the final boss of the game
+The seventh boss is the final boss of the game, similar to the fifth boss and has almost the same mechanic.   
+It has 2 lightsaber weapons at both sides that can be destroyed by firing at them, and a center part that has to be destroyed twice to win.  
+Unlike the fifth boss destroying the side weapons won't destroy the center covert, it will just lower the boss damage output.  
+This boss will constantly fire a little worm of shots from the center, when the player destroys the center cover an orb will be seen and it will start to shot simple bullet to the player.   
+At killing this boss the screen will fade to black to show the end game text and then loop to the start of the game.

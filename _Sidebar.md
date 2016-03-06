@@ -11,6 +11,16 @@
       * [Main Weapons](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#main-weapons)
       * [Special Weapons](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#special-weapons)
   * [Power ups](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#power-ups)
+  * [Enemies](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#enemies)
+      * [Regular](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#regular)
+      * [Bosses](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#bosses)
+         * [First boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#first-boss)
+         * [Second boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#second-boss)
+         * [Third boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#third-boss)
+         * [Fourth boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#fourth-boss)
+         * [Fifth boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#fifth-boss)
+         * [Sixth boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#sixth-boss)
+         * [Seventh boss](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/Desing#seventh-boss)
 
 * [User Interface](https://github.com/HakunaMatata-te/Outzone-Tribute/wiki/User-Interface)
 

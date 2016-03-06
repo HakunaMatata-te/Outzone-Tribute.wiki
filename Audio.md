@@ -42,7 +42,7 @@
 * [5 - Letter movement of intro Out Zone.](https://drive.google.com/open?id=0B4VE67xz6BFCaGdzRHBrR284czA)
 * [6 - ](https://drive.google.com/open?id=0B4VE67xz6BFCQUtDckhhTm4tX1U)
 * [7 - ](https://drive.google.com/open?id=0B4VE67xz6BFCVndrdUZacGhQQ1U)
-* [8 - ](https://drive.google.com/open?id=0B4VE67xz6BFCU0FhX2xkdkZVNGs)
+* [8 - When the player take the power up or change weapon.](https://drive.google.com/open?id=0B4VE67xz6BFCU0FhX2xkdkZVNGs)
 * [9 - When the player take the energy.](https://drive.google.com/open?id=0B4VE67xz6BFCT0F6YWpoLWZid1U)
 * [10 - ](https://drive.google.com/open?id=0B4VE67xz6BFCNi01UEs5S2ZoTTg)
 * [11 - ](https://drive.google.com/open?id=0B4VE67xz6BFCaGpSSUxIX1J6TFE)

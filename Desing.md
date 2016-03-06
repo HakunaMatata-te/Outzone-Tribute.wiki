@@ -22,7 +22,9 @@ from the legendary battalion death of the space.*
 
 #Level Analysis
 
-The will of the game it is to destroy aliens and Survive As you get into the enemy fortress, of course the difficulty increases as you progress.
+The will of the game it is to destroy aliens and Survive As you get into the enemy fortress, of course the difficulty increases as you progress. 
+
+We only have analyzed the first two levels which will be the ones we will focus to develop our game.
 
 ####Level 1:
 At level one, the difficulty is quite low except the final boss, which always presents a great challenge.  
